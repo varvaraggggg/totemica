@@ -1,0 +1,8 @@
+@font-face {
+	font-family: 'Kaliningrad Historical G';
+	src: url('./fonts/Kaliningrad_Historical_G_1.ttf') 
+  format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

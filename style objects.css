@@ -1,0 +1,270 @@
+:root {
+  --design-width: 1440;
+  --design-height: 7047;
+  --bg: #f6dec6;
+  --accent: #f2c400;
+  --dark: #1f1f1f;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #FFE0BC;
+  font-family: "PT Sans", sans-serif;
+  font-family: 'TexasCyr', serif;
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+body {
+  position: relative;
+  width: 100%;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.wrapper {
+  position: relative;
+  width: 1440px;
+  height: 7047px;
+  transform-origin: top center;
+  background: #FFE0BC;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+p { line-height: 1.3; }
+
+.title .t1,
+.Zagolovok1 .t1,
+.Zagolovok2 .t1,
+.Zagolovok3 .t1,
+.Zagolovok4 .t1,
+.Zagolovok5 .t1 {
+  position: absolute;
+  font-weight: 300;
+  font-family: 'TexasCyr' serif;
+}
+
+.canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 420px;
+}
+.canvas .title {
+  position: absolute;
+  z-index: 4; 
+}
+.text-block .t1 {
+  position: absolute;
+  z-index: 8;
+  top: 1070px;
+  left: 575px;
+  font-size: 36px; 
+  color: #8b5b00; 
+  
+}
+.text-block .t2 {
+  position: absolute;
+  z-index: 9;
+  top: 1073px;
+  left: 540px;
+  font-size: 36px; 
+  color: #8b5b00; 
+  
+}
+
+.cactus-stripes {
+  width: 100%;
+  position: absolute;
+  object-fit: contain;
+}
+
+.cactus-1,
+.cactus-2,
+.cactus-3,
+.cactus-logo, 
+.title-line {
+  position: absolute;
+  object-fit: contain;
+}
+
+.cactus-stripes {left: -7px; ; top: 546px; ; width: 1476px; ; height: 267px; ; z-index: 1;}
+.title-line {left: 400.16px; ; top: 774px; ; width: 1082.84px; ; height: 26px; ; z-index: 1;}
+.cactus-1 { left: 193px; top: 259px; width: 234.76px; height: 393.37px; z-index: 2; }
+.cactus-2 { left: 500px; top: 110px; width: 284.77px; height: 477.15px; z-index: 3;}
+.cactus-3 { left: 776px; top: 267px; width: 256.86px; height: 416.15px; z-index: 4; }
+.cactus-logo { left: 22px; top: 18px; width: 94.96px; }
+
+.strelka-1, .strelka-2, .strelka-3,
+.podch-1, .podch-2, .podch-3,
+.strelka-4, .strelka-5, .strelka-6 {
+  position: absolute; object-fit: contain;
+}
+
+.strelka-1 { left: 117px; top: 1290.56px; width: 120.41px; height: 87.37px; }
+.strelka-2 { left: 325.58px; top: 1290px; width: 120.41px; height: 87.37px; }
+.strelka-3 { left: 532.45px; top: 1290.44px; width: 120.41px; height: 87.37px;}
+.podch-1   { left: 111px; top: 1442px; width: 220px; height: 31px; }
+.podch-2   { left: 384px; top: 1504px; width: 240px; height: 31px; }
+
+.podch-3   { left: 969px; top: 1554px; width: 148px; height: 37px; }
+.strelka-4 { left: 752px; top: 1661.12px; width: 120.41px; height: 87.37px; transform: rotate(180deg); }
+.strelka-5 { left: 958.87px; top: 1661.56px; width: 120.41px; height: 87.37px; transform: rotate(180deg); }
+.strelka-6 { left: 1167.45px; top: 1661px; width: 120.41px; height: 87.37px; transform: rotate(180deg); }
+
+
+.Zagolovok1, .Zagolovok2, .Zagolovok3, .Zagolovok4, .Zagolovok5 {
+  position: absolute;
+  width: 100%;
+  text-align: left;
+}
+
+
+.Zagolovok1 .t1,
+.Zagolovok2 .t1 { font-size: 128px; }
+.Zagolovok3 .t1 { font-size: 128px; }
+.Zagolovok4 .t1 { font-size: 128px; }
+.Zagolovok4 .t2 { font-size: 128px; }
+.Zagolovok5 .t1 { font-size: 128px; }
+
+.shift1, .shift2, .shift3, .shift4, .shift5, .shift6, .shift7 {
+  position: absolute;
+  width: 100%;
+  color: var(--brown);
+}
+
+.block-1-1, .block-1-2, .block-1-3,
+.block-2-1, .block-2-2, .block-2-3,
+.block-3-1, .block-3-2, .block-3-3,
+.figure-1, .figure-2, .figure-3 {
+  z-index: 0Gj;
+  position: absolute;
+  object-fit: contain;
+}
+
+.block-1-1 { left: 118px; top: 2208px; width: 285px; height: 300px; }
+.block-1-2 { left: 340px; top: 2153px; width: 63px; height: 63px; }
+.block-1-3 { left: 118px; top: 2494px; width: 63px; height: 63px; }
+.block-2-1 { left: 577px; top: 2208px; width: 286px; height: 300px; }
+.block-2-2 { left: 523px; top: 2208px; width: 63px; height: 63px; }
+.block-2-3 { left: 853px; top: 2445px; width: 63px; height: 63px; }
+.block-3-1 { left: 1037px; top: 2208px; width: 287px; height: 300px; }
+.block-3-2 { left: 981px; top: 2502px; width: 63px; height: 63px; }
+.block-3-3 { left: 1318px; top: 2145px; width: 63px; height: 63px; }
+
+.figure-1 { left: 203px; top: 2244px; width: 115.86px; height: 74px; }
+.figure-2 { left: 673.4px; top: 2239px; width: 84px; height: 93.6px; }
+.figure-3 { left: 1127.16px; top: 2232.62px; width: 95.91px; height: 106.72px; }
+
+.line-1, .line-2, .line-3, .line-4 {
+  position: absolute; 
+  object-fit: contain;
+  width: 100%;
+}
+
+.Rectangle-1, .Rectangle-2, .Rectangle-3, .Rectangle-3b, .Rectangle-4, .Rectangle-5,
+.podch-4, .podch-5,
+.podch-6, .podch-7, .podch-8, .podch-9 , .podch-10 , .podch-11 {
+  position: absolute; object-fit: contain;
+}
+
+.Rectangle-1 { left: 1087px; top: 2791px; width: 73px; height: 85px; }
+.Rectangle-2 { left: 1239px; top: 2916px; width: 73px; height: 85px; transform: rotate(180deg); }
+.Rectangle-3 { left: 1163.55px; top: 3043.09px; width: 73px; height: 85px; }
+.Rectangle-3b{ left: 253px; top: 2791px; width: 73px; height: 85px; transform: rotate(180deg); }
+.Rectangle-4 { left: 92px; top: 2916px; width: 73px; height: 85px; transform: rotate(90deg); }
+.Rectangle-5 { left: 173px; top: 3061.74px; width: 73px; height: 85px; transform: rotate(270deg); }
+.podch-4   { left: 820px; top: 2933px; width: 287px; height: 39px; }
+.podch-5   { left: 306px; top: 2969px; width: 262px; height: 39px; }
+
+.line-1 { left: 0px; top: 3413px; width: 1440px; height: 20px; }
+.line-2 { left: 0px; top: 3433px; width: 1440px; height: 21px; }
+.line-3 { left: 0px; top: 3454px; width: 1440px; height: 20px; }
+.line-3b{ left: 0px; top: 3474px; width: 1440px; height: 21px; }
+.line-4 { left: 0px; top: 3474px; width: 1440px; height: 21px; }
+
+
+.podch-6   { left: 457px; top: 3984px; width: 145px; height: 29px; }
+.podch-7   { left: 166px; top: 4044px; width: 270px; height: 29px; }
+.podch-8   { left: 791px; top: 4120px; width: 115px; height: 29px; }
+.podch-9   { left: 1200px; top: 4179px; width: 157px; height: 29px; }
+
+.mini-cactus,
+.mini-star,
+.mini-blocks,
+.green-form,
+.orange-form,
+.brown-form,
+.bracelets,
+.suitcase,
+.billboard,
+.star-1, .star-2, .star-3, .star-4, .star-5, .star-6, .star-7, .star-8, .star-9, .star-10, .star-11 {
+  position: absolute;
+  object-fit: contain;
+}
+
+.mini-cactus {left: 268.9px; top: 4385px; width: 56.76px; height: 89.75px;}
+.mini-star {left: 263.9px; top: 4527px; width: 63px; height: 64.8px;}
+.mini-blocks {left: 260px; top: 4665.26px; width: 76.32px; height: 48.74px;}
+.green-form { left: 422.9px; top: 4395px; width: 746px; height: 70px; }
+.orange-form { left: 422.9px; top: 4524px; width: 746px; height: 70px;}
+.brown-form { left: 422.9px; top: 4653px; width: 747px; height: 70px;}
+.bracelets { left: 117px; top: 5230px; width: 363px; height: 291px; }
+.suitcase { left: 577px; top: 5330px; width: 363px; height: 291px;}
+.billboard { left: 1037px; top: 5430px; width: 363px;height: 291px; }
+
+.star-1 { left: 117px; top: 5892px; width: 69px;height: 64px; }
+.star-2 { left: 231px; top: 5892px; width: 68px;height: 64px; }
+.star-3 { left: 344px; top: 5892px; width: 69px;height: 64px; }
+.star-4 { left: 459px; top: 5892px; width: 67px;height: 64px; }
+.star-5 { left: 572px; top: 5892px; width: 69px;height: 64px; }
+.star-6 { left: 686px; top: 5892px; width: 68px;height: 64px; }
+.star-7 { left: 799px; top: 5892px; width: 69px;height: 64px; }
+.star-8 { left: 914px; top: 5892px; width: 67px;height: 64px; }
+.star-9 { left: 1027px; top: 5892px; width: 69px;height: 64px; }
+.star-10 { left: 1141px; top: 5892px; width: 68px;height: 64px; }
+.star-11 { left: 1254px; top: 5892px; width: 69px;height: 64px; }
+
+.podch-10  { left: 782px; top: 6299px; width: 185px; height: 39px; }
+.podch-11  { left: 671px; top: 6346px; width: 119px; height: 39px; }
+
+.content-form,
+.medium-cactus,
+.medium-cactus2,
+.medium-cactus3,
+.medium-cactus4,
+.medium-cactus5,
+.medium-cactus6,
+.medium-cactus7,
+.medium-cactus8,
+.medium-cactus9,
+.logo-2 {
+  position: absolute;
+  object-fit: contain;
+}
+
+.content-form { left: 0px; top: 6781px; ; width: 1440px; height: 266px;}
+.logo-2 { left: 1077px; top: 6897px; ; width: 247px; height: 137.27px;}
+.medium-cactus { left: 78px; top: 6642px; ; width: 93.67px; height: 156px;}
+.medium-cactus2 { left: 227.08px; top: 6642px; ; width: 98.66px; height: 156px;}
+.medium-cactus3 { left: 381px; top: 6642px; ; width: 93.67px; height: 156px;}
+.medium-cactus4 { left: 530.08px; top: 6642px; ; width: 98.66px; height: 156px;}
+.medium-cactus5 { left: 678px; top: 6642px; ; width: 93.67px; height: 156px;}
+.medium-cactus6 { left: 827.08px; top: 6642px; ; width: 98.66px; height: 156px;}
+.medium-cactus7 { left: 981px; top: 6642px; ; width: 93.67px; height: 156px;}
+.medium-cactus8 { left: 1130.08px; top: 6642px; ; width: 98.66px; height: 156px;}
+.medium-cactus9 { left: 1269px; top: 6642px; ; width: 93.67px; height: 156px;}
+
+.shift5-text {
+  z-index: 9999;          
+  pointer-events: auto;
+  
+}

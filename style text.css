@@ -1,0 +1,150 @@
+.title {
+  position: absolute;
+  top: 55px;
+  left: 228px;
+  color: #1e1e1e;
+  font-size: 16.25vw;
+  font-family: 'Kaliningrad Historical G', serif;
+
+}
+
+.text-block .t1 {
+  position: absolute;
+  top: 540px;
+  left: 1071px;
+  color: #6E3E02;
+  font-size: 36px;
+  font-family: 'PT Sans', sans-serif;
+  font-style: italic;
+}
+
+.text-block .t2 {
+  position: absolute;
+  top: 575px;
+  left: 1070px;
+  color: #6E3E02;
+  font-size: 36px;
+  font-family: 'PT Sans', sans-serif;
+  font-style: normal;
+}
+
+.Zagolovok1 {
+  position: absolute;
+  top: 959px;
+  left: 420px;
+  color: #955200;
+  font-size: 8.9vw;
+  font-family: 'Kaliningrad Historical G', serif;
+}
+
+.Zagolovok2 {
+  position: absolute;
+  top: 1076px;
+  left: 344px;
+  color: rgba(149,82,0,0.6);
+  font-size: 8.9vw;
+  font-family: 'Kaliningrad Historical G', serif;
+}
+
+.Zagolovok3 {
+  position: absolute;
+  top: 1940px;
+  left: 113px;
+  color: #955200;
+  font-size: 8.9vw;
+  font-family: 'Kaliningrad Historical G', serif;
+}
+
+.Zagolovok4 .t1{
+  position: absolute;
+  top: 3575px;
+  left: 480px;
+  color: #955200;
+  font-size: 6.9vw; 
+  font-family: 'Kaliningrad Historical G', serif;
+  letter-spacing: 0;
+}
+.Zagolovok4 .t2{
+  position: absolute;
+  top: 3700px;
+  left: 403px;
+  color: #955200;
+  font-size: 6.9vw; 
+  font-family: 'Kaliningrad Historical G', serif;
+  letter-spacing: 0;
+}
+
+.Zagolovok5 .t1 {
+  position: absolute;
+  top: 4997px;
+  left: 633px;
+  color: #955200;
+  font-size: 6.9vw;
+  font-family: 'Kaliningrad Historical G', serif;
+  letter-spacing: -0.022em;
+  line-height: 0.75;
+}
+
+.shift1-text .t1 { position:absolute; top: 1407px; left: 145px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift1-text .t2 { position:absolute; top: 1438px; left: 115px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift1-text .t3 { position:absolute; top:1470px; left: 135px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift1-text .t4 { position:absolute; top:1500px; left:235px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.shift2-text .t1 { position:absolute; top:1546px; left: 852px; font-family:'PT Sans',sans-serif; font-size:36px; font-weight:700; color:#1e1e1e; }
+.shift2-text .t2 { position:absolute; top:1590px; left: 720px; font-family:'PT Sans',sans-serif; font-size:36px; font-weight:700; color:#1e1e1e; }
+
+.shift3-text .t1 { position:absolute; top: 2362px; left: 155px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift3-text .t2 { position:absolute; top: 2392px;; left: 187px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift3-text .t3 { position:absolute; top: 2422px; left: 167px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift3-text .t4 { position:absolute; top: 2452px; left: 195px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.shift4-text .t1 { position:absolute; top:2362px; left: 612px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift4-text .t2 { position:absolute; top: 2392px; left: 608px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift4-text .t3 { position:absolute; top: 2422px; left: 632px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift4-text .t4 { position:absolute; top: 2452px; left: 634px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.shift5-text .t1 { position:absolute; top: 2362px; left:1078px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; z-index: 9999;}
+.shift5-text .t2 { position:absolute; top: 2392px; left: 1092px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; z-index: 9999;}
+.shift5-text .t3 { position:absolute; top: 2422px; left:1069px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; z-index: 9999;}
+.shift5-text .t4 { position:absolute; top: 2452px; left: 1093px;   font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; z-index: 9999;}
+
+.medium-title .t1 { position:absolute; top: 2924px;; left: 328px; font-family:'PT Sans',sans-serif; font-size:36px; font-weight:700; color:#1e1e1e; }
+.medium-title .t2 { position:absolute; top:2964px; left: 309px; font-family:'PT Sans',sans-serif; font-size:36px; font-weight:700; color:#1e1e1e; }
+.medium-title .t3 { position:absolute; top:3004px; left:390px; font-family:'PT Sans',sans-serif; font-size:36px; font-weight:700; color:#1e1e1e; }
+
+.mini-zagolovok {
+  position: absolute;
+  top: 3903px;
+  left: 116px;
+  color: #1e1e1e;
+  font-size: 36px;
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 700;
+}
+
+.shift6 .t1 { position:absolute; top:3949px; left:116px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift6 .t2 { position:absolute; top:3979px; left:116px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift6 .t3 { position:absolute; top:4009px; left:116px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift6 .t4 { position:absolute; top:4039px; left:116px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.shift7 .t1 { position:absolute; top:4115px; left:730px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift7 .t2 { position:absolute; top:4145px; left: 730px;; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift7 .t3 { position:absolute; top:4175px; left:730px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.shift7 .t4 { position:absolute; top:4209px; left:730px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.quests .t1 { position:absolute; top:4413px; left:476.9px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.quests .t2 { position:absolute; top:4542px; left:478.9px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+.quests .t3 { position:absolute; top: 4672px; left:476.9px; font-family:'PT Sans',sans-serif; font-size:26px; color:#1e1e1e; }
+
+.end .t1 { position:absolute; top: 6291px; left: 462px; font-family:'PT Sans',sans-serif; font-size: 36px; font-weight:700; color:#1e1e1e; }
+.end .t2 { position:absolute; top: 6341px; left: 545px;   font-family:'PT Sans',sans-serif; font-size: 36px; font-weight:700; color:#1e1e1e; }
+
+.content-text .t1 { position:absolute; top: 6822px; left:115px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t2 { position:absolute; top: 6822px; left:498px; font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t3 { position:absolute; top:6822px; left:805px; font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t4 { position:absolute; top:6866px; left:117px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t5 { position:absolute; top:6910px; left:117px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t6 { position:absolute; top:6954px; left: 117px;  font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t7 { position:absolute; top: 6866px; left:495px; font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+.content-text .t8 { position:absolute; top:6858px; left:805px; font-family:'PT Sans',sans-serif; font-size:26px; color:#f1f1f1; }
+
